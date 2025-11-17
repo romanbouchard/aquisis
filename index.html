@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Force Policière du Quénada — FPdQ / Queniada Aquisìs</title>
+  <meta name="description" content="Site officiel (fictif) — Force Policière du Quénada (FPdQ) — Queniada Aquisìs (QA)">
+  <style>
+    /* Styles simples, responsive, et accessibles pour une single-page HTML */
+    :root{--bg:#f8fafc;--card:#ffffff;--muted:#6b7280;--brand1:#0ea5a4;--brand2:#0369a1}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;line-height:1.5;background:var(--bg);color:#0f172a}
+    .container{max-width:1100px;margin:0 auto;padding:20px}
+    header{background:linear-gradient(90deg,var(--brand2),var(--brand1));color:#fff;padding:18px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:8px;background:rgba(255,255,255,0.12);display:flex;align-items:center;justify-content:center;font-weight:700}
+    nav{display:flex;gap:12px;align-items:center}
+    nav a{color:rgba(255,255,255,0.95);text-decoration:none;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr;gap:18px;padding:32px 0}
+    .hero-card{background:var(--card);padding:18px;border-radius:10px;box-shadow:0 6px 18px rgba(11,22,39,0.06)}
+    h1{margin:0;font-size:26px}
+    h2{margin:0;font-size:20px}
+    p.lead{color:var(--muted)}
+
+    .stats{display:flex;gap:12px;margin-top:14px}
+    .stat{background:var(--card);padding:10px;border-radius:8px;flex:1;text-align:center;box-shadow:0 4px 12px rgba(11,22,39,0.04)}
+
+    section{padding:28px 0;border-bottom:1px solid rgba(11,22,39,0.04)}
+    .grid-3{display:grid;grid-template-columns:repeat(1,1fr);gap:12px}
+    .card{background:var(--card);padding:16px;border-radius:10px;box-shadow:0 6px 16px rgba(11,22,39,0.04)}
+    ul{margin:10px 0 0 18px}
+
+    .units{display:grid;grid-template-columns:repeat(1,1fr);gap:12px}
+    .unit{padding:12px;border-radius:8px;background:#fff}
+
+    form input, form textarea, form select{width:100%;padding:10px;border-radius:8px;border:1px solid #e6e9ee;margin-top:8px}
+    button{background:var(--brand1);color:white;padding:10px 14px;border-radius:8px;border:none;font-weight:700;cursor:pointer}
+    .muted{color:var(--muted)}
+
+    .news-grid{display:grid;grid-template-columns:repeat(1,1fr);gap:12px}
+    .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+    .gallery .pic{background:#e6eef0;height:110px;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#475569}
+
+    footer{padding:18px 0;color:#94a3b8}
+
+    /* Responsive */
+    @media(min-width:700px){
+      .hero{grid-template-columns:1fr 420px}
+      .grid-3{grid-template-columns:2fr 1fr}
+      .units{grid-template-columns:repeat(2,1fr)}
+      .news-grid{grid-template-columns:repeat(3,1fr)}
+    }
+    @media(min-width:1100px){
+      .gallery{grid-template-columns:repeat(8,1fr)}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center">
+      <div class="brand">
+        <div class="logo">FPdQ</div>
+        <div>
+          <div style="font-weight:800">Force Policière du Quénada</div>
+          <div style="font-size:13px;opacity:0.9">Queniada Aquisìs — Service provincial de sécurité</div>
+        </div>
+      </div>
+      <nav aria-label="Navigation principale">
+        <a href="#home">Accueil</a>
+        <a href="#about">À propos</a>
+        <a href="#units">Unités</a>
+        <a href="#recruit">Recrutement</a>
+        <a href="#news">Actualités</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="home" class="hero">
+      <div class="hero-card">
+        <p class="muted">Service public • Sécurité • Proximité</p>
+        <h1>Force Policière du Quénada — FPdQ</h1>
+        <p class="lead">La FPdQ protège les citoyennes et citoyens du Quénada. Notre mission : maintenir l'ordre, prévenir la criminalité, intervenir rapidement et respecter les droits fondamentaux de tous.</p>
+        <div class="stats" aria-hidden>
+          <div class="stat"><strong>Fondée</strong><div>1791</div></div>
+          <div class="stat"><strong>Agents</strong><div>≈ 12 400</div></div>
+          <div class="stat"><strong>Couverture</strong><div>Province entière</div></div>
+        </div>
+        <div style="margin-top:14px;display:flex;gap:8px">
+          <a href="#recruit"><button>Postule</button></a>
+          <a href="#about" style="align-self:center;margin-left:6px"><button style="background:#fff;color:var(--brand2);border:1px solid rgba(3,105,161,0.12)">En savoir plus</button></a>
+        </div>
+      </div>
+
+      <aside class="card" aria-label="Présentation équipement">
+        <div style="height:160px;background:#eef7f7;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#0f172a;font-weight:700">Visuel unité — Équipement</div>
+        <p class="muted" style="margin-top:10px">Véhicules, drones, unité nautique, centre d'opérations avancées.</p>
+      </aside>
+    </section>
+
+    <section id="about">
+      <div class="grid-3">
+        <div>
+          <h2>À propos — Histoire & valeurs</h2>
+          <p class="muted">La FPdQ a évolué pour répondre aux défis modernes. Nous misons sur la transparence, le respect des droits et la proximité avec la communauté.</p>
+          <ul>
+            <li>Intégrité</li>
+            <li>Professionnalisme</li>
+            <li>Service communautaire</li>
+            <li>Innovation & formation continue</li>
+          </ul>
+        </div>
+        <div>
+          <div class="card">
+            <strong>Structure</strong>
+            <p class="muted" style="margin-top:8px">Direction générale, divisions régionales et unités spécialisées réparties sur tout le territoire.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="units">
+      <h2>Unités & spécialisations</h2>
+      <div class="units" style="margin-top:12px">
+        <div class="unit">
+          <strong>Patrouille</strong>
+          <p class="muted">Présence visible, prévention, interventions d'urgence.</p>
+        </div>
+        <div class="unit">
+          <strong>Enquêtes</strong>
+          <p class="muted">Investigations, criminalistique, cyber renseignement.</p>
+        </div>
+        <div class="unit">
+          <strong>Tactique (Équipe Tactique)</strong>
+          <p class="muted">Opérations à haut risque, libération d'otages.</p>
+        </div>
+        <div class="unit">
+          <strong>Marine</strong>
+          <p class="muted">Sécurité maritime, patrouilles côtières et SAR.</p>
+        </div>
+        <div class="unit">
+          <strong>Appui Aérien</strong>
+          <p class="muted">Surveillance, transport rapide, appui aux forces au sol.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="recruit">
+      <h2>Recrutement — Joins-toi à la FPdQ</h2>
+      <div style="display:grid;grid-template-columns:1fr;gap:12px;margin-top:12px">
+        <form id="recruitForm" class="card" onsubmit="return handleRecruit(event)">
+          <label>Nom complet<input type="text" id="r_name" required></label>
+          <label>Courriel<input type="email" id="r_email" required></label>
+          <label>Âge<input type="number" id="r_age" min="16" required></label>
+          <label>Pourquoi veux-tu nous joindre?<textarea id="r_motive" rows="4" required></textarea></label>
+          <div style="display:flex;gap:8px;margin-top:10px">
+            <button type="submit">Envoyer</button>
+            <button type="button" onclick="resetRecruit()" style="background:#fff;color:var(--brand2);border:1px solid rgba(3,105,161,0.12)">Réinitialiser</button>
+          </div>
+          <p id="recruitMsg" class="muted" style="margin-top:8px"></p>
+        </form>
+
+        <div class="card">
+          <strong>Pré requis</strong>
+          <ul>
+            <li>Citoyenneté du Quénada ou permis valide</li>
+            <li>18+ ans (minimum requis pour la plupart des postes)</li>
+            <li>Casier judiciaire compatible</li>
+            <li>Formation fournie par l'académie de la FPdQ</li>
+          </ul>
+          <strong style="display:block;margin-top:10px">Processus</strong>
+          <p class="muted">Sélection — Épreuves physiques — Entrevue — Vérifications — Formation.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="news">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <h2>Actualités</h2>
+        <div>
+          <label class="muted">Filtrer
+            <select id="newsFilter" onchange="filterNews()">
+              <option value="all">Toutes</option>
+              <option value="annonce">Annonce</option>
+              <option value="opération">Opération</option>
+              <option value="communauté">Communauté</option>
+            </select>
+          </label>
+        </div>
+      </div>
+      <div id="newsGrid" class="news-grid" style="margin-top:12px">
+        <!-- News items injected by JS -->
+      </div>
+    </section>
+
+    <section id="gallery">
+      <h2>Galerie</h2>
+      <p class="muted">Images d'opérations, d'équipement et d'événements communautaires.</p>
+      <div class="gallery" style="margin-top:12px">
+        <!-- placeholders -->
+        <div class="pic">Photo 1</div>
+        <div class="pic">Photo 2</div>
+        <div class="pic">Photo 3</div>
+        <div class="pic">Photo 4</div>
+        <div class="pic">Photo 5</div>
+        <div class="pic">Photo 6</div>
+        <div class="pic">Photo 7</div>
+        <div class="pic">Photo 8</div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div style="display:grid;grid-template-columns:1fr;gap:12px;margin-top:12px">
+        <div class="card">
+          <strong>Quartier général</strong>
+          <p class="muted" style="margin-top:8px">Place Centrale 1, Ville de Quénada — Téléphone: (000) 111-2222 — Courriel: info@fpdq.qu</p>
+          <div style="height:120px;background:#eef2f6;border-radius:8px;display:flex;align-items:center;justify-content:center;margin-top:8px;color:#475569">Carte (simulée)</div>
+        </div>
+        <form class="card" onsubmit="return handleContact(event)">
+          <label>Nom<input id="c_name" required></label>
+          <label>Courriel<input id="c_email" type="email" required></label>
+          <label>Message<textarea id="c_message" rows="4" required></textarea></label>
+          <div style="margin-top:10px"><button type="submit">Envoyer</button></div>
+          <p id="contactMsg" class="muted" style="margin-top:8px"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap">
+      <div>
+        <div style="font-weight:700">FPdQ — Force Policière du Quénada</div>
+        <div style="font-size:13px;opacity:0.9">© " + new Date().getFullYear() + " FPdQ — Tous droits réservés.</div>
+      </div>
+      <div style="font-size:13px;opacity:0.9;margin-top:8px">Politique de confidentialité • Mentions légales</div>
+    </div>
+  </footer>
+
+  <script>
+    // News data (exemples)
+    const NEWS = [
+      {id:1,title:"FPdQ lance une nouvelle unité cyber",date:"2024-09-12",tag:"annonce",excerpt:"Une équipe dédiée aux menaces numériques et à la cyberdéfense du Quénada."},
+      {id:2,title:"Opération 'Sentinelle' réussie",date:"2025-03-02",tag:"opération",excerpt:"Neutralisation d'un réseau de contrebande opérant dans la région sud."},
+      {id:3,title:"Journée portes ouvertes 2025",date:"2025-06-21",tag:"communauté",excerpt:"Venez jaser avec nos agents et découvrir l'équipement."}
+    ];
+
+    function renderNews(list){
+      const grid = document.getElementById('newsGrid');
+      grid.innerHTML = '';
+      list.forEach(n=>{
+        const el = document.createElement('article');
+        el.className = 'card';
+        el.innerHTML = `<div style="font-size:13px;color:var(--muted)">${n.date}</div><h3 style="margin:6px 0">${n.title}</h3><p class="muted">${n.excerpt}</p><div style="margin-top:8px"><button onclick=\"alert('Lire: ${n.title.replace(/'/g,'\\\'')}')\">Lire</button></div>`;
+        grid.appendChild(el);
+      });
+    }
+
+    function filterNews(){
+      const f = document.getElementById('newsFilter').value;
+      if(f==='all') renderNews(NEWS);
+      else renderNews(NEWS.filter(n=>n.tag===f));
+    }
+    // init
+    renderNews(NEWS);
+
+    // Recruitment form handlers (simulés)
+    function handleRecruit(e){
+      e.preventDefault();
+      const name = document.getElementById('r_name').value.trim();
+      const email = document.getElementById('r_email').value.trim();
+      const age = Number(document.getElementById('r_age').value);
+      const motive = document.getElementById('r_motive').value.trim();
+      const msg = document.getElementById('recruitMsg');
+      if(!name||!email||!age||!motive){ msg.textContent='Remplis tous les champs, stp.'; return false; }
+      if(age < 18){ msg.textContent='Tu dois avoir au moins 18 ans pour postuler.'; return false; }
+      msg.textContent = 'Merci! Ta candidature a été reçue (simulée). On te contactera si t\'es retenu.';
+      // simulate clearing
+      document.getElementById('r_name').value=''; document.getElementById('r_email').value=''; document.getElementById('r_age').value=''; document.getElementById('r_motive').value='';
+      return false;
+    }
+    function resetRecruit(){
+      document.getElementById('r_name').value=''; document.getElementById('r_email').value=''; document.getElementById('r_age').value=''; document.getElementById('r_motive').value='';
+      document.getElementById('recruitMsg').textContent='Formulaire réinitialisé.';
+    }
+
+    // Contact form
+    function handleContact(e){
+      e.preventDefault();
+      const name = document.getElementById('c_name').value.trim();
+      const email = document.getElementById('c_email').value.trim();
+      const message = document.getElementById('c_message').value.trim();
+      const out = document.getElementById('contactMsg');
+      if(!name||!email||!message){ out.textContent='Remplis tous les champs, stp.'; return false; }
+      out.textContent = 'Message envoyé (simulation). Merci!';
+      document.getElementById('c_name').value=''; document.getElementById('c_email').value=''; document.getElementById('c_message').value='';
+      return false;
+    }
+  </script>
+</body>
+</html>
